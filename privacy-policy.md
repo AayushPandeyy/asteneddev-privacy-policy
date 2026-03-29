@@ -1,6 +1,6 @@
 # Privacy Policy for FinSync
 
-**Last updated:** February 2026
+**Last updated:** March 2026
 
 FinSync is a personal finance tracking application developed by **Aayush Pandey**.  
 Your privacy is important to us, and this Privacy Policy explains how we collect, use, store, and protect your information when you use the FinSync app.
@@ -16,7 +16,7 @@ FinSync may collect the following types of information:
 
 ### 2. Financial Data
 - Income and expense records
-- Transaction categories, notes, and amounts entered by the user
+- Transaction categories, titles, notes, and amounts entered by the user
 
 All financial data is entered voluntarily by the user and is used only to provide core app functionality.
 
@@ -70,14 +70,8 @@ Users have the right to:
 - Access their personal and financial data
 - Request deletion of their account and associated data
 
-To request data deletion, please contact us using the details below.
-
----
-
-## Children’s Privacy
-
-FinSync is not intended for use by children under the age of 13.  
-We do not knowingly collect personal information from children under 13.
+To request data deletion, please contact us using the form below.
+https://docs.google.com/forms/d/1m6hf6KJm0VXYq8wGzf50FHpo2ry20epRUOOm8FTWEHg/edit
 
 ---
 
@@ -92,7 +86,7 @@ Any changes will be posted on this page with an updated revision date.
 
 If you have any questions or concerns about this Privacy Policy, you can contact us at:
 
-**Email:** pandeyaayush@example.com
+**Email:** ap200061@gmail.com
 
 ---
 
