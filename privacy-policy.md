@@ -50,7 +50,7 @@ FinSync uses the following third-party services:
 
 - **Firebase Authentication**
 - **Firebase Firestore**
-- **Firebase Analytics** (if enabled)
+- **Firebase Analytics** 
 - **Firebase Crashlytics**
 
 These services may collect information as governed by their respective privacy policies.
